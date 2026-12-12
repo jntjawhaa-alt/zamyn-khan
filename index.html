@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Замын хань — машины медиа флаш</title>
+<meta name="claude:search" content="Монгол хэл дээрх борлуулалтын вэб сайт: Toyota, Lexus, Mercedes-Benz, Hyundai, Kia машины дэлгэцэнд тоглуулах 6 төрлийн тусдаа медиа флаш — клип видео, MP3 дуу, сонсдог ном, хүүхэлдэйн кино, хошин шог. Машины загвараа хайж сонгох, флаш бүрийн доторх төрлүүдийг харж шууд захиалах, хүргэлт үнэгүй. Од эрхэс, мананцар бүхий сансрын (galaxy) хар ягаан загвартай, шилэн картуудтай онлайн дэлгүүрийн хуудас.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* Galaxy: гүн сансар, ягаан-нил мананцар, цэнхэр од. Нэг л өнгөний сэдэв. */
+:root{color-scheme:dark;--bg:#05030f;--ink:#f2efff;--mut:#a9a3cf;--vio:#8b5cff;--mag:#ff4fb8;--cy:#38e1ff;--red:#ff4f6d;--line:rgba(255,255,255,.12);--glass:rgba(255,255,255,.045);--glass2:rgba(255,255,255,.08);--ok:#5ff0b0;--grad:linear-gradient(100deg,#8b5cff,#ff4fb8 60%,#ff8a5c)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(60% 50% at 85% 5%,rgba(139,92,255,.35),transparent 70%),radial-gradient(50% 40% at 0% 40%,rgba(255,79,184,.18),transparent 70%),radial-gradient(60% 50% at 60% 100%,rgba(56,225,255,.12),transparent 70%),var(--bg)}
+#sky{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4.4vw,46px)}
+a{color:inherit}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;border:0;background:var(--grad);color:#fff;font:800 16px Manrope,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 8px 30px rgba(255,79,184,.35),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(255,79,184,.5),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn.g{background:var(--glass);border:1px solid var(--line);box-shadow:none;backdrop-filter:blur(10px)}
+.btn.g:hover{background:var(--glass2)}
+:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+.eye{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--cy);font-size:13px;font-weight:800}
+.eye::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--cy);box-shadow:0 0 10px var(--cy)}
+.khee{height:16px;opacity:.55;background:linear-gradient(90deg,transparent,var(--vio),var(--mag),var(--cy),transparent);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='16'%3E%3Cpath d='M0 13h9V3h18v10h-6V8h-6v5h21' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E") repeat-x center;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='16'%3E%3Cpath d='M0 13h9V3h18v10h-6V8h-6v5h21' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E") repeat-x center}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+section,header.hero{position:relative}
+.cb{position:absolute;top:12px;right:clamp(12px,3vw,28px);z-index:2;display:none;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px dashed var(--mag);background:rgba(5,3,15,.8);color:var(--ink);font:700 14px Manrope,sans-serif;cursor:pointer}
+.side{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:6;display:none;writing-mode:vertical-rl;padding:18px 10px;min-width:44px;border:0;border-radius:12px 0 0 12px;background:var(--grad);color:#fff;font:800 14px Manrope,sans-serif;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+body.cm .cb{display:inline-flex}body.cm .side{display:block}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<style>
+nav{position:sticky;top:12px;z-index:5;margin:12px clamp(10px,3vw,28px) 0}
+nav .w{display:flex;align-items:center;gap:18px;min-height:62px;max-width:1200px;border-radius:999px;border:1px solid var(--line);background:rgba(10,6,28,.6);backdrop-filter:blur(16px);padding-inline:12px 10px}
+.logo{display:flex;align-items:center;gap:10px;padding-left:8px;font:700 16px Unbounded,sans-serif;text-decoration:none;white-space:nowrap}
+.logo svg{filter:drop-shadow(0 0 8px rgba(255,79,184,.6))}
+.lt{display:flex;flex-direction:column;line-height:1.1}
+.lt small{margin-top:2px;font:700 10px Manrope,sans-serif;letter-spacing:.08em;color:var(--mut)}
+nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0;font-weight:600;color:var(--mut)}
+nav ul a{display:block;padding:8px 14px;border-radius:999px;text-decoration:none;transition:background .2s,color .2s}
+nav ul a:hover{color:var(--ink);background:var(--glass2)}
+nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media(max-width:900px){nav ul{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav><div class="w">
+  <a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cff"/><stop offset="1" stop-color="#ff4fb8"/></linearGradient></defs><path d="M15 3l4 4-4 4-4-4zM15 19l4 4-4 4-4-4zM3 15l4-4 4 4-4 4zM19 15l4-4 4 4-4 4z" fill="none" stroke="url(#lg)" stroke-width="2"/><circle cx="15" cy="15" r="2.5" fill="#38e1ff"/></svg><span class="lt">Замын хань<small>Dolby Audio</small></span></a>
+  <ul><li><a href="#models">Загварууд</a></li><li><a href="#content">Агуулга</a></li><li><a href="#how">Ашиглах</a></li><li><a href="#faq">Асуулт</a></li></ul>
+  <a class="btn" href="#order">Захиалах</a>
+</div></nav>
+
+<style>
+.hero{overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:center;padding-block:64px 72px}
+.hero h1{font-size:clamp(34px,5.2vw,60px);letter-spacing:-.01em}
+.hero h1 b{font-weight:700;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--mut);max-width:34em;margin:18px 0 26px}
+.price{display:flex;align-items:center;gap:14px;margin-bottom:28px;flex-wrap:wrap}
+.price strong{font:700 clamp(36px,5vw,50px) Unbounded,sans-serif;text-shadow:0 0 30px rgba(139,92,255,.6)}
+.price span{color:var(--mut)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.free{position:relative;display:flex;align-items:center;gap:14px;width:fit-content;max-width:100%;margin:-8px 0 28px;padding:10px 20px 10px 12px;border-radius:22px;border:1px solid rgba(95,240,176,.5);background:linear-gradient(100deg,rgba(95,240,176,.16),rgba(56,225,255,.08));box-shadow:0 0 34px rgba(95,240,176,.22);overflow:hidden}
+.free::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-50%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.18),transparent);animation:shm 3.6s ease-in-out infinite}
+@keyframes shm{0%,40%{left:-50%}100%{left:120%}}
+.free svg{flex:none;width:76px;height:46px}
+.free strong{display:block;font:700 clamp(17px,2vw,21px) Unbounded,sans-serif;color:#5ff0b0;text-shadow:0 0 18px rgba(95,240,176,.6)}
+.free small{display:block;color:var(--mut);font-size:13.5px}
+.whl{transform-box:fill-box;transform-origin:center;animation:spn .55s linear infinite}
+@keyframes spn{to{transform:rotate(360deg)}}
+.vb{animation:bmp .35s ease-in-out infinite alternate}
+@keyframes bmp{to{transform:translateY(-1.2px)}}
+.rd{stroke-dasharray:7 7;animation:rd .5s linear infinite}
+@keyframes rd{to{stroke-dashoffset:14}}
+.spd path{animation:spd .7s ease-in infinite}
+.spd path:nth-child(2){animation-delay:.2s}.spd path:nth-child(3){animation-delay:.4s}
+@keyframes spd{0%{opacity:0;transform:translateX(8px)}40%{opacity:1}100%{opacity:0;transform:translateX(-8px)}}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:30px;max-width:520px}
+.facts span{padding:12px 14px;border-radius:16px;border:1px solid var(--line);background:var(--glass);color:var(--mut);font-size:13px;line-height:1.35}
+.facts b{display:block;color:var(--ink);font:700 20px Unbounded,sans-serif;margin-bottom:2px}
+.stage{position:relative}
+.stage::before,.stage::after{content:"";position:absolute;left:50%;top:46%;border-radius:50%;border:1px solid rgba(139,92,255,.35);transform:translate(-50%,-50%) rotate(-12deg);pointer-events:none}
+.stage::before{width:118%;height:62%;animation:orb 18s linear infinite}
+.stage::after{width:96%;height:44%;border-color:rgba(56,225,255,.28);animation:orb 26s linear infinite reverse}
+@keyframes orb{to{transform:translate(-50%,-50%) rotate(348deg)}}
+.planet{position:absolute;right:2%;top:2%;width:clamp(40px,7vw,80px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd0f0,#ff4fb8 40%,#5a1fb0 80%);box-shadow:0 0 40px rgba(255,79,184,.6);animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.hero svg.dash{position:relative;width:100%;height:auto;filter:drop-shadow(0 30px 60px rgba(139,92,255,.45))}
+.swv{transform-box:view-box;transform-origin:291px 372px;transform:rotate(-180deg);animation:swv 6s ease-in-out infinite}
+@keyframes swv{0%,15%{transform:rotate(0)}45%,85%{transform:rotate(-180deg)}100%{transform:rotate(-360deg)}}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr);padding-block:36px 48px}.stage{order:-1}.facts{max-width:none}}
+</style>
+<header class="hero" id="top"><div class="w">
+  <div class="rv">
+    <span class="eye">Машины медиа флаш · 6 төрөл · 32GB</span>
+    <h1>Урт замд хэрэгтэй бүхэн — <b>6 төрлийн флаш</b></h1>
+    <p class="lead">Хуучны болон орчин үеийн бүх хит дуу — клип болон аудио хэлбэрээр, мөн хүүхэлдэйн кино, сонсдог ном, монгол хошин шог. Төрөл бүр тусдаа флаш — хэрэгтэйгээ сонгоорой. Машины USB-д залгаад шууд тоглуулна — интернэт, утас хэрэггүй.</p>
+    <div class="price"><strong>110,000₮</strong><span>/ флаш бүр</span></div>
+    <div class="free" role="note"><svg viewBox="0 0 76 46" aria-hidden="true"><defs><linearGradient id="vg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ff0b0"/><stop offset="1" stop-color="#38e1ff"/></linearGradient></defs>
+      <g class="spd" stroke="#5ff0b0" stroke-width="2.4" stroke-linecap="round"><path d="M3 13h10"/><path d="M0 21h9"/><path d="M4 29h10"/></g>
+      <g class="vb"><rect x="17" y="5" width="33" height="26" rx="4" fill="url(#vg)"/><path d="M50 11h10l9 10v10H50z" fill="#38e1ff"/><path d="M53 14h6l6 7H53z" fill="#05030f" opacity=".75"/>
+      <path d="M27 13l6-3 6 3v7l-6 3-6-3z M27 13l6 3 6-3 M33 16v7" fill="none" stroke="#05030f" stroke-width="1.6" stroke-linejoin="round" opacity=".8"/>
+      <circle cx="68" cy="27" r="1.6" fill="#fff59a"/></g>
+      <g class="whl"><circle cx="27" cy="33" r="5.6" fill="#05030f" stroke="#eafff7" stroke-width="2.4"/><path d="M27 29v8M23 33h8" stroke="#eafff7" stroke-width="1.4"/></g>
+      <g class="whl"><circle cx="58" cy="33" r="5.6" fill="#05030f" stroke="#eafff7" stroke-width="2.4"/><path d="M58 29v8M54 33h8" stroke="#eafff7" stroke-width="1.4"/></g>
+      <path class="rd" d="M0 42h76" stroke="#5ff0b0" stroke-width="1.6" opacity=".55"/></svg>
+      <div><strong>Хүргэлт үнэгүй</strong><small>Захиалгаа хаалган дээрээ хүлээн авна</small></div></div>
+    <div class="cta"><a class="btn" href="#order">Захиалга өгөх</a><a class="btn g" href="#models">Миний машинд таарах уу?</a></div>
+    <div class="facts"><span><b id="mc">8</b>загварт тохируулсан</span><span><b>6</b>төрлийн флаш</span><span><b>USB-A·C</b>2 талаараа</span></div>
+  </div>
+  <div class="stage rv"><i class="planet" aria-hidden="true"></i>
+  <svg class="dash" viewBox="0 0 640 420" role="img" aria-label="Машины дэлгэц дээр флашны агуулгын цэс, доор нь USB-A, Type-C порт болон USB-A, Type-C 2 талаараа уншдаг жижиг металл 32GB USB 3.1 флаш">
+    <defs>
+      <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#24145a"/><stop offset="1" stop-color="#07051a"/></linearGradient>
+      <linearGradient id="dsh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1040"/><stop offset="1" stop-color="#05030f" stop-opacity="0"/></linearGradient>
+      <linearGradient id="mtl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6fb"/><stop offset=".5" stop-color="#aab2c8"/><stop offset="1" stop-color="#e3e7f1"/></linearGradient>
+      <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6385"/><stop offset=".45" stop-color="#2c3354"/><stop offset="1" stop-color="#1a2040"/></linearGradient>
+      <linearGradient id="gal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cff"/><stop offset="1" stop-color="#ff4fb8"/></linearGradient>
+    </defs>
+        <rect x="70" y="40" width="500" height="290" rx="22" fill="#05030f" stroke="#3b2a7a" stroke-width="1.5"/>
+    <rect x="84" y="54" width="472" height="262" rx="12" fill="url(#scr)"/>
+    <text x="104" y="86" fill="#a9b3d6" font-family="Manrope" font-size="13" font-weight="600">USB · ЗАМЫН ХАНЬ</text>
+    <text x="536" y="86" fill="#a9b3d6" font-family="Manrope" font-size="13" text-anchor="end">12:30</text>
+    <g font-family="Manrope" font-size="13" font-weight="700" fill="#eef2ff">
+      <rect x="104" y="102" width="140" height="92" rx="10" fill="url(#gal)"/><text x="118" y="180">Клип видео</text><path d="M118 118 l20 12 -20 12z" fill="#fff"/>
+      <rect x="252" y="102" width="140" height="92" rx="10" fill="#2a1d5e"/><text x="266" y="180">MP3 дуу</text><circle cx="276" cy="130" r="9" fill="none" stroke="#ff3b47" stroke-width="3"/>
+      <rect x="400" y="102" width="136" height="92" rx="10" fill="#2a1d5e"/><text x="414" y="180">Сонсдог ном</text><path d="M414 140 h30 M420 122 v30" stroke="#9db8ff" stroke-width="3"/>
+      <rect x="104" y="202" width="140" height="92" rx="10" fill="#2a1d5e"/><text x="118" y="266">Хүүхэлдэйн кино</text><text x="118" y="283" font-size="11" font-weight="600" fill="#a9b3d6">3–10 нас</text><circle cx="128" cy="230" r="10" fill="#ffd23f"/>
+      <rect x="252" y="202" width="140" height="92" rx="10" fill="#2a1d5e"/><text x="266" y="266">Хүүхэлдэйн кино</text><text x="266" y="283" font-size="11" font-weight="600" fill="#a9b3d6">10–18 нас</text><rect x="266" y="220" width="22" height="18" rx="3" fill="#9db8ff"/>
+      <rect x="400" y="202" width="136" height="92" rx="10" fill="#ff3b47"/><text x="414" y="280">Хошин шог</text><path d="M418 232 q12 12 24 0" stroke="#fff" stroke-width="3" fill="none"/>
+    </g>
+    <g class="port">
+      <rect x="458" y="352" width="98" height="38" rx="9" fill="#070a16" stroke="#3a4470" stroke-width="1.2"/>
+      <rect x="470" y="365" width="34" height="13" rx="1.5" fill="#000" stroke="#7e879f" stroke-width="1"/>
+      <rect x="472.5" y="370.5" width="29" height="4.5" rx=".8" fill="#2f6bff"/>
+      <rect x="516" y="367" width="26" height="9" rx="4.5" fill="#000" stroke="#7e879f" stroke-width="1"/>
+      <rect x="521" y="370.6" width="16" height="1.8" rx=".9" fill="#aab2c8"/>
+      <text x="487" y="403" fill="#a9b3d6" font-family="Manrope,sans-serif" font-size="7.5" font-weight="800" text-anchor="middle">USB-A</text>
+      <text x="529" y="403" fill="#a9b3d6" font-family="Manrope,sans-serif" font-size="7.5" font-weight="800" text-anchor="middle">TYPE-C</text>
+    </g>
+    <g class="flash" transform="translate(74 93) scale(.75)">
+      <ellipse cx="288" cy="394" rx="96" ry="4.5" fill="#000" opacity=".45"/>
+      <rect x="284" y="359" width="66" height="26" rx="5" fill="#c3cadc" stroke="#7e879f" stroke-width=".8"/>
+      <rect x="350" y="365" width="4" height="14" rx="1" fill="#8a93ad"/>
+      <rect x="354" y="366" width="17" height="12" rx="2.5" fill="url(#mtl)" stroke="#7e879f" stroke-width=".8"/>
+      <path d="M356 372 h13" stroke="#8a93ad" stroke-width=".8"/>
+      <rect x="369.5" y="366.3" width="4" height="11.4" rx="2" fill="#c9d0e2" stroke="#7e879f" stroke-width=".6"/>
+      <rect x="370.7" y="368.5" width="1.6" height="7" rx=".8" fill="#0b1020"/>
+      <g class="swv">
+        <path d="M291 355 H364 A17 17 0 0 1 364 389 H291 A17 17 0 0 1 291 355Z" fill="url(#mtl)" stroke="#7e879f" stroke-width=".8"/>
+        <rect x="284" y="357.5" width="82" height="4" rx="2" fill="#fff" opacity=".55"/>
+        <path d="M286 386 h76" stroke="#6f7892" stroke-width="1" stroke-linecap="round" opacity=".45"/>
+        <ellipse cx="366" cy="372" rx="5.5" ry="4.2" fill="#1a2040" stroke="#5b647f" stroke-width="1"/>
+      </g>
+      <circle cx="291" cy="372" r="4.5" fill="url(#mtl)" stroke="#6f7892" stroke-width=".8"/>
+      <circle cx="291" cy="372" r="1.6" fill="#8a93ad"/>
+    </g>
+    <g class="flabel" font-family="Manrope,sans-serif" font-weight="800" text-anchor="start">
+      <text x="86" y="364" fill="#eef2ff" font-size="17">32GB</text>
+      <text x="134" y="364" fill="#a9b3d6" font-size="9" letter-spacing=".4">USB 3.1</text>
+      <text x="86" y="380" fill="#ff3b47" font-size="9" letter-spacing=".4">USB-A + TYPE-C</text>
+      <text x="86" y="393" fill="#eef2ff" font-size="9">2 талаараа уншина</text>
+    </g>
+  </svg>
+
+  </div>
+</div><div class="khee"></div></header>
+
+<style>
+section{padding-block:clamp(60px,9vw,110px)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:34px}
+.sub{color:var(--mut);font-size:17px;max-width:40em;margin:14px 0 0}
+.search{position:relative;flex:0 1 340px}
+.search input{width:100%;min-height:50px;padding:0 16px 0 46px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--ink);font:16px Manrope,sans-serif;backdrop-filter:blur(10px)}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--mut)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tab{min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--mut);font:700 14px Manrope,sans-serif;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--grad);color:#fff;border-color:transparent}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.chip{position:relative;min-height:84px;padding:14px 16px;border-radius:18px;border:1px solid var(--line);background:var(--glass);color:var(--ink);text-align:left;cursor:pointer;font:inherit;backdrop-filter:blur(10px);transition:transform .2s,border-color .2s,background .2s}
+.chip:hover{transform:translateY(-3px);border-color:rgba(139,92,255,.6);background:var(--glass2)}
+.chip small{display:block;color:var(--mut);font-size:13px}
+.chip em{display:block;font-style:normal;color:var(--mut);font-size:12px;margin-bottom:2px}
+.chip strong{font:700 19px Unbounded,sans-serif}
+.chip[aria-pressed=true]{border-color:transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,var(--grad) border-box;border:1.5px solid transparent;box-shadow:0 0 30px rgba(255,79,184,.35)}
+.none{color:var(--mut);display:none;margin:10px 0}
+.ok{margin-top:20px;min-height:28px;font-weight:600}
+.ok b{color:var(--ok)}
+.ok a{color:var(--cy)}
+</style>
+<section id="models"><div class="w">
+  <div class="head rv"><div><span class="eye">Тохирох машин</span><h2>Таны машинд яг тааруулсан</h2>
+  <p class="sub">Монголд түгээмэл, 2017 оноос хойших загварууд. Файлын формат, хавтасны бүтцийг эдгээр загварын дэлгэц уншдаг байдлаар бэлдсэн. Жагсаалтад байхгүй бол 8883-6396 руу асуугаарай.</p></div>
+  <label class="search"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Загвар хайх</span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="srch" type="search" placeholder="Жишээ нь: LC300, Prado, GLS"></label></div>
+  <div class="tabs" id="tabs" role="group" aria-label="Брэнд"></div>
+  <div class="chips" id="chips"></div>
+  <p class="none" id="none">Ийм загвар олдсонгүй — 8883-6396 руу залгаж асуугаарай.</p>
+  <p class="ok" id="ok" aria-live="polite"></p>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{position:relative;display:flex;flex-direction:column;padding:28px;border-radius:24px;background:var(--glass);border:1px solid var(--line);overflow:hidden;backdrop-filter:blur(12px);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.22)}
+.card .n{font:700 clamp(34px,4vw,48px) Unbounded,sans-serif;line-height:1}
+.card .u{color:var(--mut);font-size:14px;margin:8px 0 16px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card>p{margin:0 0 18px;color:var(--mut);font-size:15px}
+.card i{position:absolute;right:-30px;top:-30px;width:140px;height:140px;border-radius:50%;filter:blur(6px)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.06);font-size:13px;font-weight:600}
+.tags li.more{display:none}
+.card.open .tags li.more{display:list-item}
+.buy{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:20px;border-top:1px solid var(--line)}
+.card>:nth-last-child(2){margin-bottom:20px}
+.buy strong{font:700 20px Unbounded,sans-serif}
+.buy .btn{min-height:44px;padding:0 20px;font-size:15px}
+.tg{margin-top:14px;align-self:flex-start;min-height:40px;padding:0 4px;border:0;background:none;color:var(--cy);font:800 14px Manrope,sans-serif;cursor:pointer}
+.smp{margin:20px 0 0;font-size:13px;color:var(--mut)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="content"><div class="w">
+  <div class="head rv"><div><span class="eye">Агуулга</span><h2>6 төрлийн флаш — тус бүрт юу байгаа вэ</h2>
+  <p class="sub">Аав ээж, хүүхэд, өвөө эмээ — гэр бүл бүхэлдээ замдаа сонсож, үзэх зүйлтэй. Төрөл бүр тусдаа флаш, дотроо хавтсаар ангилагдсан. Хүссэнээ сонгоод захиалаарай.</p></div></div>
+  <div class="grid" id="grid"></div>
+  <p class="smp">Клип видеоны 17 төрөл нь флашны жинхэнэ хавтаснууд. Бусад багцын жагсаалт жишээ — жинхэнэ агуулгаар солигдоно.</p>
+</div></section>
+
+<style>
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.steps::before{content:"";position:absolute;left:8%;right:8%;top:42px;height:2px;background:linear-gradient(90deg,var(--vio),var(--mag),var(--cy));opacity:.5}
+.step{position:relative;padding:24px;border-radius:24px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(12px)}
+.step b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--grad);font:700 18px Unbounded,sans-serif;box-shadow:0 0 24px rgba(255,79,184,.5)}
+.step h3{font-size:19px;margin:16px 0 6px}
+.step p{margin:0;color:var(--mut)}
+.step p.wait{margin-top:14px;padding:12px 14px;border-radius:14px;background:rgba(255,79,109,.1);border:1px solid rgba(255,79,109,.35);font-size:14px;font-weight:600;color:var(--ink)}
+.step p.wait strong{color:var(--red);font-weight:800}
+.note{margin-top:22px;padding:16px 20px;border-radius:18px;background:var(--glass);border:1px solid var(--line);border-left:3px solid var(--cy);font-size:15px;color:var(--mut)}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}.steps::before{display:none}}
+</style>
+<section id="how"><div class="w">
+  <div class="head rv"><div><span class="eye">Ашиглах</span><h2>3 алхамд тоглуулна</h2>
+  <p class="sub">Нэмэлт програм, тохиргоо шаардахгүй.</p></div></div>
+  <div class="steps rv">
+    <div class="step"><b>1</b><h3>USB-д залгах</h3><p>Флашаа машины USB портод залгана.</p><p class="wait"><strong>Анхааруулга:</strong> Флашаа залгасны дараа 3–4 минут хүлээгээрэй. Агуулга ихтэй тул дараа нь ачаалагдана.</p></div>
+    <div class="step"><b>2</b><h3>«USB» эх сурвалж сонгох</h3><p>Дэлгэцийн аудио/видео цэснээс USB-г сонгоно.</p></div>
+    <div class="step"><b>3</b><h3>Хавтсаа сонгоод тоглуулах</h3><p>Флаш доторх агуулга хавтсаар ангилагдсан тул хайх амархан.</p></div>
+  </div>
+  <p class="note">Аюулгүй байдлын үүднээс ихэнх машины урд дэлгэц явж байх үед видеог хаадаг. Явж байхад хөгжим, хошин шог сонсож, видеог зогсоол дээр эсвэл арын дэлгэцээр (байгаа бол) үзээрэй.</p>
+</div></section>
+
+<style>
+.ord{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start}
+form,.done{padding:28px;border-radius:28px;border:1px solid var(--line);background:rgba(255,255,255,.05);backdrop-filter:blur(16px);box-shadow:0 30px 80px rgba(139,92,255,.18)}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select{min-height:50px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:rgba(5,3,15,.6);color:var(--ink);font:16px Manrope,sans-serif;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus{border-color:var(--vio);box-shadow:0 0 0 4px rgba(139,92,255,.2);outline:0}
+select option,select optgroup{background:#120a2a;color:var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:50px;height:50px;border-radius:14px;border:1px solid var(--line);background:var(--glass2);color:var(--ink);font-size:22px;cursor:pointer}
+.qty input{width:76px;text-align:center}
+.dl{display:flex;justify-content:space-between;align-items:center;color:var(--mut)}
+.dl b{padding:4px 12px;border-radius:999px;background:rgba(95,240,176,.15);border:1px solid rgba(95,240,176,.45);color:#5ff0b0;font-size:14px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;padding-top:12px;border-top:1px solid var(--line)}
+.tot strong{font:700 30px Unbounded,sans-serif;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+form .btn{width:100%}
+.contact p{color:var(--mut);margin:0}
+.ph{display:block;font:700 clamp(28px,3.8vw,42px) Unbounded,sans-serif;margin:6px 0 22px;text-decoration:none;color:var(--ink);text-shadow:0 0 30px rgba(56,225,255,.4)}
+.fb{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 20px 0 14px;border-radius:16px;background:#1877f2;color:#fff;font-weight:800;text-decoration:none;margin-top:8px;box-shadow:0 8px 30px rgba(24,119,242,.35)}
+.fb svg{flex:none}
+.done{display:none;border-color:rgba(95,240,176,.5)}
+.done pre{white-space:pre-wrap;font:15px/1.6 Manrope,sans-serif;margin:10px 0 14px}
+@media(max-width:860px){.ord{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="order"><div class="w ord">
+  <div class="contact rv">
+    <span class="eye">Захиалга</span>
+    <h2>Захиалга өгөх</h2>
+    <p class="sub" style="margin-bottom:26px">Маягтаа бөглөөд илгээхэд таны захиалгын мэдээлэл бэлэн болно. Бид холбогдож хүргэлтийг тохирно.</p>
+    <p>Утас / Viber</p>
+    <a class="ph" href="tel:88836396">8883-6396</a>
+    <p>Facebook хуудас</p>
+    <a class="fb" href="https://www.facebook.com/search/top?q=%D0%97%D0%B0%D0%BC%D1%8B%D0%BD%20%D1%85%D0%B0%D0%BD%D1%8C"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Замын хань</a>
+  </div>
+  <div class="rv">
+    <form id="f" novalidate>
+      <label>Барааны нэр, төрөл<select id="prd"></select></label>
+      <label>Нэр<input id="nm" required autocomplete="name" placeholder="Таны нэр"></label>
+      <div class="row">
+        <label>Утас<input id="tel" required inputmode="tel" autocomplete="tel" placeholder="8 оронтой"></label>
+        <label>Машины загвар<select id="mdl"></select></label>
+      </div>
+      <label>Хүргэх хаяг<input id="adr" autocomplete="street-address" placeholder="Дүүрэг, хороо, байр"></label>
+      <label>Тоо ширхэг<div class="qty"><button type="button" id="mn" aria-label="Хасах">−</button><input id="q" type="number" min="1" value="1"><button type="button" id="pl" aria-label="Нэмэх">+</button></div></label>
+      <div class="dl"><span>Хүргэлт</span><b>Үнэгүй</b></div>
+      <div class="tot"><span>Нийт дүн</span><strong id="sum"></strong></div>
+      <p id="err" style="margin:0;color:var(--red);min-height:1.2em" aria-live="polite"></p>
+      <button class="btn" type="submit">Захиалга илгээх</button>
+    </form>
+    <div class="done" id="done" aria-live="polite">
+      <strong>Баярлалаа! Таны захиалга:</strong>
+      <pre id="msg"></pre>
+      <button class="btn" type="button" id="cp">Захиалгыг хуулах</button>
+      <p style="font-size:14px;color:var(--mut);margin:12px 0 0">Хуулсан текстээ 8883-6396 дугаар руу Viber-ээр эсвэл Facebook хуудас руу илгээгээрэй.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#qa{display:grid;gap:10px;margin-top:28px}
+details{border:1px solid var(--line);border-radius:18px;background:var(--glass);padding:4px 20px;transition:background .2s}
+details[open]{background:var(--glass2)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;font-weight:800;font-size:17px;min-height:56px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:700 22px Unbounded,sans-serif;color:var(--cy);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mut);margin:0 0 16px;max-width:60em}
+</style>
+<section id="faq"><div class="w">
+  <div class="rv"><span class="eye">Асуулт</span><h2>Түгээмэл асуулт</h2></div>
+  <div id="qa"></div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding-block:28px 100px;color:var(--mut);font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:5;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 20px;border-radius:999px;border:1px solid var(--line);background:rgba(10,6,28,.8);backdrop-filter:blur(16px);transform:translateY(120%);transition:transform .3s}
+.bar.on{transform:none}
+.bar strong{display:block;font:700 18px Unbounded,sans-serif;line-height:1.1}
+.bar small{display:block;color:#5ff0b0;font-size:12px;font-weight:800}
+.bar .btn{min-height:46px}
+@media(max-width:760px){.bar{display:flex}}
+</style>
+<div class="khee"></div>
+<footer><div class="w">
+  <span>© 2026 Замын хань · Улаанбаатар · 8883-6396</span>
+</div></footer>
+<div class="bar" id="bar"><span><strong>110,000₮</strong><small>Хүргэлт үнэгүй</small></span><a class="btn" href="#order">Захиалах</a></div>
+
+<script>
+{
+const fmt=n=>n.toLocaleString('en-US')+'₮',SHOW=8;
+/* Бараа: [нэр, үнэ]. Шинэ бараа нэмэхдээ энд нэг мөр нэмнэ. */
+const prods=[['Клип видео · 1000 клип, 17 төрөл',110000],['MP3 аудио · 5000 дуу, 25 төрөл',110000],['Сонсдог ном · Монгол сонгодог зохиол',110000],['Хүүхэлдэйн кино · 3–10 нас',110000],['Хүүхэлдэйн кино 2 · 10–18 нас',110000],['Монгол хошин шог',110000]];
+let P=prods[0][1];
+const models=[
+ ['Toyota','LC300','2021 оноос'],['Toyota','LC250','2024 оноос'],['Toyota','LC200','2017–2021'],['Toyota','Prado 150','2017–2023'],['Toyota','Prius','2017 оноос'],['Toyota','Camry','2017 оноос'],['Toyota','RAV4','2019 оноос'],['Toyota','Highlander','2017 оноос'],['Toyota','Harrier','2017 оноос'],['Toyota','Alphard','2017 оноос'],['Toyota','Hilux','2017 оноос'],
+ ['Lexus','LX700','2024 оноос'],['Lexus','LX600','2022 оноос'],['Lexus','LX570','2017–2021'],['Lexus','LM550','2023 оноос'],['Lexus','GX550','2024 оноос'],['Lexus','GX460','2017–2023'],['Lexus','RX','2017 оноос'],['Lexus','NX','2017 оноос'],['Lexus','ES','2018 оноос'],
+ ['Mercedes-Benz','G-Class','2018 оноос'],['Mercedes-Benz','GLS','2019 оноос'],['Mercedes-Benz','GLE','2019 оноос'],['Mercedes-Benz','S-Class','2017 оноос'],['Mercedes-Benz','E-Class','2017 оноос'],['Mercedes-Benz','C-Class','2017 оноос'],['Mercedes-Benz','GLC','2017 оноос'],
+ ['Hyundai','Santa Fe','2018 оноос'],['Hyundai','Palisade','2019 оноос'],['Hyundai','Tucson','2017 оноос'],['Hyundai','Sonata','2017 оноос'],['Hyundai','Elantra','2017 оноос'],
+ ['Kia','Sorento','2017 оноос'],['Kia','Sportage','2017 оноос'],['Kia','Carnival','2018 оноос']
+];
+const brands=[...new Set(models.map(m=>m[0]))];
+const packs=[
+ ['1000','клип · 17 төрөл','Клип видео','Бүх видео клип таны машинд Full HD дүрс, Dolby Atmos дуугаралттайгаар тоглогдоно.','#2f6bff',
+  ['Эстрад, хип хоп 2026','Зохиолын дуу 2026','Billboard 2026','K-Pop 2026','Рок поп 2026','AI дуунууд','90-ээд оны дуунууд','Хип хоп хуучны дуунууд','Орос дуунууд','Хурд, Харанга, Никитон, Чингис хаан','Гадаад хуучны дуунууд','Mint, ZU club, Relax хит','Рок поп хуучны дуунууд','Хүүхдийн шинэ дуу','Зохиол 2015–2023','Ардын дуунууд','Монгол аялгуунууд']],
+ ['5000','дуу · 25 төрөл','MP3 аудио','25 төрлөөр ангилсан дуу, хавтас бүр тусдаа.','#e8323e',
+  ['Монгол поп','Монгол рок','Монгол хип хоп','Эстрад','Ардын дуу','Уртын дуу','Хөөмий','Морин хуур','Зохиолын дуу','Хайрын дуу','Аав ээжийн дуу','Ретро 70–90','Шинэ жилийн дуу','Замын дуу','Англи поп','Солонгос поп','Орос поп','Рок','R&B','Дэнс','Ремикс','Жааз','Классик','Кантри','Хүүхдийн дуу']],
+ ['MN','сонсдог ном','Монгол сонгодог зохиол','Монгол сонгодог уран зохиолыг уншсан сонсдог ном — замдаа чихээрээ уншина.','#6b8cff',
+  ['Роман','Түүх','Өгүүллэг','Шүлэг','Түүхэн зохиол','Үлгэр, домог','Бурханы ном','Хүүхдийн ном']],
+ ['3–10','нас','Хүүхэлдэйн кино','Бага насны хүүхдэд тохирсон хүүхэлдэйн кинонууд.','#f2b705',
+  ['Монгол хүүхэлдэйн кино','Монгол үлгэр','Монгол хэлээр орчуулсан','Хүүхдийн дуу','Боловсролын кино']],
+ ['10–18','нас','Хүүхэлдэйн кино 2','Өсвөр насныханд зориулсан кинонууд.','#12a35a',
+  ['Адал явдалт','Уран зөгнөлт','Анимэ','Монгол хэлээр орчуулсан']],
+ ['ХА!','хошин шог','Монгол хошин шог','Замд инээд нэмэх монгол хошин шогийн бүтээлүүд.','#ff7a1a',
+  ['Тайзны хошин шог','Шог жүжиг','Стенд ап','Хошин дуу','Шинэ жилийн тоглолт']]
+];
+const faq=[
+ ['Миний машинд ажиллах уу?','Монголд түгээмэл, 2017 оноос хойших Toyota, Lexus, Mercedes-Benz, Hyundai, Kia-ийн «Загварууд» хэсэгт байгаа загваруудын үйлдвэрийн дэлгэцэнд тохируулан бэлдсэн. Өөр загвартай бол 8883-6396 руу залгаж асуугаарай.'],
+ ['Яаж тоглуулах вэ?','USB портод залгаад дэлгэцийн аудио эх сурвалжаас USB-г сонгоно. Флаш доторх агуулга хавтсаар ангилагдсан.'],
+ ['Явж байхад видео гарах уу?','Ихэнх машины урд дэлгэц аюулгүй байдлын үүднээс явж байх үед видеог хаадаг. Хөгжим, аудио хэвийн тоглоно.'],
+ ['Хүргэлт байгаа юу?','Тийм, хүргэлт үнэгүй. Захиалга өгсний дараа бид утсаар холбогдож хүргэх цагийг тохирно.']
+];
+
+const $=id=>document.getElementById(id);
+let brand='Бүгд';
+$('mc').textContent=models.length;
+$('tabs').innerHTML=['Бүгд',...brands].map(b=>`<button class="tab" type="button" data-b="${b}" aria-pressed="${b===brand}">${b}</button>`).join('');
+const drawChips=()=>{
+ const s=$('srch').value.trim().toLowerCase(),cur=$('mdl').value;
+ const list=models.filter(([b,m])=>(brand==='Бүгд'||b===brand)&&(!s||(b+' '+m).toLowerCase().includes(s)));
+ $('chips').innerHTML=list.map(([b,m,y])=>`<button class="chip" type="button" aria-pressed="${cur===b+' '+m}" data-m="${b} ${m}"><em>${b}</em><strong>${m}</strong><small>${y}</small></button>`).join('');
+ $('none').style.display=list.length?'none':'block';
+};
+$('tabs').addEventListener('click',e=>{const t=e.target.closest('.tab');if(!t)return;brand=t.dataset.b;document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-pressed',x===t));drawChips()});
+$('srch').addEventListener('input',drawChips);
+$('grid').innerHTML=packs.map(([n,u,h,p,c,t],i)=>`<article class="card rv"><i style="background:radial-gradient(circle,${c}66,transparent 70%)"></i><div class="n" style="color:${c};text-shadow:0 0 24px ${c}88">${n}</div><div class="u">${u}</div><h3>${h}</h3><p>${p}</p><ul class="tags">${t.map((x,j)=>`<li${j>=SHOW?' class="more"':''}>${x}</li>`).join('')}</ul>${t.length>SHOW?`<button class="tg" type="button" data-i="${i}" aria-expanded="false">+ ${t.length-SHOW} төрөл харах</button>`:''}<div class="buy"><strong>${fmt(prods[i][1])}</strong><button class="btn" type="button" data-buy="${i}">Захиалах</button></div></article>`).join('');
+$('grid').addEventListener('click',e=>{const b=e.target.closest('[data-buy]');if(!b)return;$('prd').value=b.dataset.buy;P=prods[+b.dataset.buy][1];upd();$('order').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+$('grid').addEventListener('click',e=>{const b=e.target.closest('.tg');if(!b)return;const c=b.closest('.card'),o=c.classList.toggle('open'),t=packs[b.dataset.i][5];b.setAttribute('aria-expanded',o);b.textContent=o?'Хураах':`+ ${t.length-SHOW} төрөл харах`});
+$('mdl').innerHTML='<option value="">Сонгох</option>'+brands.map(b=>`<optgroup label="${b}">${models.filter(m=>m[0]===b).map(([,m])=>`<option>${b} ${m}</option>`).join('')}</optgroup>`).join('');
+$('qa').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+const pick=v=>{$('mdl').value=v;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.m===v));$('ok').innerHTML=v?`<b>✓</b> ${v} — таарна. <a href="#order">Захиалах →</a>`:'';};
+drawChips();
+$('chips').addEventListener('click',e=>{const c=e.target.closest('.chip');if(c)pick(c.dataset.m)});
+$('mdl').addEventListener('change',e=>pick(e.target.value));
+$('prd').innerHTML=prods.map(([n,p],i)=>`<option value="${i}">${n} — ${fmt(p)}</option>`).join('');
+$('prd').addEventListener('change',e=>{P=prods[+e.target.value][1];upd()});
+const q=$('q'),upd=()=>{let n=Math.max(1,parseInt(q.value)||1);q.value=n;$('sum').textContent=fmt(n*P)};
+$('mn').onclick=()=>{q.value=(+q.value||1)-1;upd()};$('pl').onclick=()=>{q.value=(+q.value||0)+1;upd()};q.oninput=upd;upd();
+$('f').addEventListener('submit',e=>{e.preventDefault();
+ const nm=$('nm').value.trim(),tel=$('tel').value.trim(),m=$('mdl').value;
+ if(!nm||!/^\d{8}$/.test(tel.replace(/\D/g,''))||!m){$('err').textContent='Нэр, 8 оронтой утас, машины загвараа бөглөнө үү.';return}
+ $('err').textContent='';
+ $('msg').textContent=`Захиалга — Замын хань\nБараа: ${prods[+$('prd').value][0]}\nНэр: ${nm}\nУтас: ${tel}\nМашин: ${m}\nХаяг: ${$('adr').value.trim()||'—'}\nТоо: ${q.value} ш\nХүргэлт: Үнэгүй\nНийт: ${fmt(q.value*P)}`;
+ $('f').style.display='none';$('done').style.display='block';
+});
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('cp').textContent='Хуулагдлаа ✓'}catch(_){$('cp').textContent='Текстийг гараар хуулна уу'}});
+
+/* Гарч ирэх хөдөлгөөн + утасны доод захиалгын мөр */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const bar=$('bar'),barIo=new IntersectionObserver(es=>es.forEach(x=>{if(x.target.id==='top')bar.dataset.t=x.isIntersecting?1:0;if(x.target.id==='order')bar.dataset.o=x.isIntersecting?1:0;bar.classList.toggle('on',bar.dataset.t==='0'&&bar.dataset.o!=='1')}));
+barIo.observe($('top'));barIo.observe($('order'));
+
+/* Од эрхэс: зөөлөн гялалзана */
+const cv=$('sky'),cx=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let stars=[],W=0,H=0;
+const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+ stars=Array.from({length:Math.round(W*H/5000)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.3+.2,p:Math.random()*6.28,s:Math.random()*.02+.004,c:Math.random()<.15?'#9be8ff':Math.random()<.2?'#ffc2ea':'#ffffff'}))};
+const draw=()=>{cx.clearRect(0,0,W,H);for(const s of stars){s.p+=s.s;cx.globalAlpha=.35+.65*Math.abs(Math.sin(s.p));cx.fillStyle=s.c;cx.beginPath();cx.arc(s.x,s.y,s.r,0,6.283);cx.fill()}cx.globalAlpha=1;if(!still&&!document.hidden)requestAnimationFrame(draw)};
+size();draw();addEventListener('resize',()=>{size();if(still)draw()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!still)requestAnimationFrame(draw)});
+
+/* Засварын сэтгэгдэл: хэсэг бүрд товч + баруун талын таб */
+const secs=[...document.querySelectorAll('header.hero,section')];
+const ico='<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+secs.forEach(s=>{const b=document.createElement('button');b.type='button';b.className='cb';b.innerHTML=ico+'Сэтгэгдэл';b.dataset.uncommentable='';s.appendChild(b)});
+const side=document.createElement('button');side.type='button';side.className='side';side.textContent='Сэтгэгдэл бичих';document.body.appendChild(side);
+const inView=()=>{let cur=secs[0];for(const s of secs){if(s.getBoundingClientRect().top<=innerHeight*0.4)cur=s}return cur};
+(async()=>{
+ let cm=null;
+ try{cm=window.claude&&typeof window.claude.use==='function'?await window.claude.use('comments'):null}catch(_){cm=null}
+ if(!cm)return;
+ document.body.classList.add('cm');
+ const open=async el=>{try{await cm.openComposer({element:el})}catch(e){if(e&&['unavailable','not_granted','capability_disabled','capability_removed','forbidden'].includes(e.code))document.body.classList.remove('cm')}};
+ document.addEventListener('click',e=>{const b=e.target.closest('.cb');if(b)open(b.parentElement)});
+ side.addEventListener('click',()=>open(inView()));
+})();
+}
+</script>
+</body>
+</html>
